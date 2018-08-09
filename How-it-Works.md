@@ -11,7 +11,7 @@ The Gainers and Losers panes show the top gainers and top losers from the last d
 `https://api.iextrading.com/1.0/stock/market/list/gainers?displayPercent=true`
 
  - ViewBox Layout built using the List Container then converted to HTML so that custom classes could be applied to individual fields.
-  - A custom header is applied by post-processing the HTML (see the []() property)
+  - A custom header is applied by post-processing the HTML (see the [Post-process Javascript](https://www.alphasoftware.com/documentation/index?search=ux%20viewbox%20builder%20post%20process%20js) property)
 
 ```
 var header = getHeader();
@@ -32,7 +32,7 @@ showTicker({dialog.object}.__gainers);
 `https://api.iextrading.com/1.0/stock/market/list/losers?displayPercent=true`
 
  - ViewBox Layout built using the List Container then converted to HTML so that custom classes could be applied to individual fields.
-  - A custom header is applied by post-processing the HTML (see the []() property)
+  - A custom header is applied by post-processing the HTML (see the [Post-process Javascript](https://www.alphasoftware.com/documentation/index?search=ux%20viewbox%20builder%20post%20process%20js) property)
 
 ```
 var header = getHeader();
@@ -85,7 +85,7 @@ function flattenTickers as c (e as p)
 end function
 ```
  - ViewBox Layout built using the List Container then converted to HTML so that custom classes could be applied to individual fields.
- - A custom header is applied by post-processing the HTML (see the []() property)
+ - A custom header is applied by post-processing the HTML (see the [Post-process Javascript](https://www.alphasoftware.com/documentation/index?search=ux%20viewbox%20builder%20post%20process%20js) property)
 
 ```
 var header = getHeader();
